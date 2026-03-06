@@ -1,0 +1,23 @@
+
+/* INNK GRAPHICS TEAM */
+	Director Comercial:Elias González
+	Contact: elias@innk.mx
+	From: CDMX
+
+	Graphic/Web Designers: 
+	Angélica Maciel, Guadalajara, Jal. MX
+	Alejandra Gutiérrez, Tampico, Tamps. MX
+	Elenna Castaño, CDMX
+
+	Web developer: Andrea Sánchez
+	Twitter: @faith_k_a
+	From: Querétaro, Qro. MX
+	
+	Web Marketing: Isaac Anaya
+	From: Guadalajara, Jal. MX
+
+/* SITE */
+	Last update:2016/03/22
+	Language: Español / English
+	Doctype: HTML5
+	IDE: Sublime Text, Bootstrap 3, FileZilla, Fireworks, Illustrator.

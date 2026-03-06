@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html class="no-js" lang="es">
+
+<head>
+	<meta charset="utf-8">
+	<title>Imagen Corporativa Profesional en Guadalajara | Innk Graphics</title>
+	<link rel="canonical" href="http://www.innk.mx/imagen-corporativa-diseno.php" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description"
+		content="En Innk Graphics, ofrecemos asesoría para el desarrollo de imagen corporativa en Guadalajara, Jalisco. Creamos logotipos e identidades visuales para que tu marca destaque en el mercado.">
+	<meta name="author" content="Innk Graphics">
+	<!-- OG TAGS -->
+	<meta property="og:title" content="Diseño de Imagen Corporativa, Identidad Corporativa :: InnkGraphics" />
+	<meta property="og:description"
+		content="En Innk Graphics, ofrecemos asesoría para el desarrollo de imagen corporativa en Guadalajara, Jalisco. Creamos logotipos e identidades visuales para que tu marca destaque en el mercado." />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="http://www.innk.mx/imagen-corporativa-diseno.php" />
+	<meta property="og:image" content="/img/og-image.jpg" />
+	<!-- ICONS -->
+	<link rel="icon" href="favicon.ico">
+	<!-- STYLESHEETS -->
+	<link href="css/vendor/bootstrap.min.css" rel="stylesheet">
+	<link href="css/main-style.css" rel="stylesheet">
+	<link href="css/responsive.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
+		integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+	<link href="https://fonts.googleapis.com/css?family=Special+Elite|Open+Sans:400,600|Roboto+Condensed:700"
+		rel="stylesheet">
+	<script src="js/vendor/ie-emulation-modes-warning.js"></script>
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	<!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+	<!-- Google Tag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-5FPP2FN');</script>
+	<!-- End Google Tag Manager -->
+</head>
+
+<body>
+	<!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FPP2FN"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+
+	<header class="container-fluid">
+		<?php include __DIR__ . '/includes/header.php';?>
+	</header>
+
+	<div class="container-fluid">
+
+		<!-- TOP BANNER -->
+		<div class="row">
+			<img src="img/divider.jpg" class="img-responsive center-block" alt="divider">
+			<div class="col-sm-12 bg-ban gray">
+				<div class="row">
+					<div class="col-md-6 col-md-offset-3">
+						<img src="img/ico-imagen.png" class="img-responsive center-block" alt="IMAGEN CORPORATIVA">
+						<h1 class="text-uppercase">Imagen Corporativa</h1>
+						<p class="hidden-xs">Diseño Corporativo + Desarrollo de Identidad corporativa + Manuales
+							Corporativos + Brochures + Logotipos + Papalería + Tarjetas de Presentación + Revistas
+							internas</p>
+					</div>
+				</div>
+			</div>
+			<img src="img/divider.jpg" class="img-responsive center-block" alt="divider">
+		</div>
+	</div>
+
+	<div class="container-fluid">
+
+		<!-- Diseño Editorial -->
+		<div class="row bg-gradient">
+			<div class="container section">
+				<div class="row">
+					<div class="col-md-12 text-center">
+						<h2>Imagen Corporativa</h2>
+					</div>
+				</div>
+				<div class="row m-top">
+					<div class="col-md-6 col-md-offset-3">
+						<!--<p class="m-top text-center">En InnkGraphics podemos asesorarte para crear un Paquete Integral
+							de Imagen Corporativa que te ayude a iniciar el proceso de construcción de marca.
+							<br><br>
+							En los mercados actuales, es de suma importancia no sólo ofrecer un servicio o producto de
+							calidad que satisface las necesidades de nuestros clientes, sino una imagen de marca que
+							atraiga, que comunique compromiso, valores y sobre todo, que represente nuestra personalidad
+							y nos permita generar un vínculo empático con nuestros clientes actuales y potenciales.
+						</p>-->
+						<p class="m-top text-center">
+						    En Innk Graphics, entendemos la importancia de una imagen corporativa sólida para diferenciarte 
+						    en un mercado competitivo. Nuestro equipo está listo para asesorarte en la creación de un 
+						    paquete integral que refleje la esencia y los valores de tu marca.
+							<br><br>
+							En el mundo actual, no basta con ofrecer productos o servicios de calidad; es fundamental 
+							transmitir una imagen de marca <strong>auténtica y atractiva</strong>. Desde el diseño de 
+							<strong>logotipos</strong> hasta la selección de <strong>colores</strong> y 
+							<strong>tipografías</strong>, cada elemento de tu identidad visual debe comunicar tu compromiso, 
+							valores y personalidad única.
+							<br><br>
+							Con nuestra experiencia y creatividad, te ayudaremos a construir una imagen corporativa que 
+							no solo atraiga a tu audiencia, sino que también cree un vínculo emocional duradero. Descubre 
+							cómo podemos potenciar tu marca con una <strong>imagen corporativa profesional y efectiva</strong>.
+						</p>
+						<div class="text-center mt-5">
+						    <h3>Potencia tu presencia en línea y haz que tu negocio destaque.</h3>
+						    <a href="/contacta-innk.php" class="btn btn-transparent-dark m-top"
+						    title="¡Contáctanos!">¡Contáctanos!</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Proyectos Diseño Editorial -->
+		<div class="row">
+			<div class="container section">
+				<div class="row">
+					<div class="col-md-12 text-center">
+						<h2>Proyectos</h2>
+					</div>
+				</div>
+				<div class="row m-top-lg">
+					<div class="container">
+						<div class="col-sm-12">
+							<ul class="proyectos">
+								<li><img src="img/tiles-ic/img-atajo.jpg" class="img-responsive center-block"
+										onmouseover="this.src='img/tiles-ic/img-atajo-hover.jpg'"
+										onmouseout="this.src='img/tiles-ic/img-atajo.jpg'"></li>
+								<li><img src="img/tiles-ic/img-oso-deli.jpg" class="img-responsive center-block"
+										onmouseover="this.src='img/tiles-ic/img-oso-deli-hover.jpg'"
+										onmouseout="this.src='img/tiles-ic/img-oso-deli.jpg'"></li>
+								<li><img src="img/tiles-ic/img-veteriana.jpg" class="img-responsive center-block"
+										onmouseover="this.src='img/tiles-ic/img-veteriana-hover.jpg'"
+										onmouseout="this.src='img/tiles-ic/img-veteriana.jpg'"></li>
+								<li><img src="img/tiles-ic/img-valles.jpg" class="img-responsive center-block"
+										onmouseover="this.src='img/tiles-ic/vetvalles-hover.jpg'"
+										onmouseout="this.src='img/tiles-ic/img-valles.jpg'"></li>
+								<li><img src="img/tiles-ic/img-vivelo.jpg" class="img-responsive center-block"
+										onmouseover="this.src='img/tiles-ic/img-vivelo-hover.jpg'"
+										onmouseout="this.src='img/tiles-ic/img-vivelo.jpg'"></li>
+								<li><img src="img/tiles-ic/img-dra-carolina.jpg" class="img-responsive center-block"
+										onmouseover="this.src='img/tiles-ic/img-dra-carolina-hover.jpg'"
+										onmouseout="this.src='img/tiles-ic/img-dra-carolina.jpg'"></li>
+								<li><img src="img/tiles-ic/img-nutreasy.jpg" class="img-responsive center-block"
+										onmouseover="this.src='img/tiles-ic/img-nutreasy-hover.jpg'"
+										onmouseout="this.src='img/tiles-ic/img-nutreasy.jpg'"></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="row">
+			<img src="img/divider.jpg" class="img-responsive center-block" alt="divider">
+		</div>
+	</div>
+
+	<div class="container-fluid">
+
+		<!-- SERVICIOS -->
+		<div class="row section">
+			<div class="col-md-12 text-center">
+				<?php include __DIR__ . '/includes/servicios.php';?>
+			</div>
+		</div>
+
+		<!-- UBICACIÓN -->
+		<div class="row m-top-xs">
+			<iframe
+				src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3733.210774012078!2d-103.39686928458858!3d20.66100220560572!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428add791fba431%3A0x5ceaf3a293852bcf!2sInnkGraphics!5e0!3m2!1ses-419!2smx!4v1556131678830!5m2!1ses-419!2smx"
+				width="100%" height="350" frameborder="0" style="border:0" allowfullscreen></iframe>
+		</div>
+
+	</div>
+
+	<footer class="container-fluid">
+		<?php include __DIR__ . '/includes/footer.php';?>
+	</footer>
+
+	<?php include __DIR__ . '/includes/whatsapp.php';?>
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+	<script src="js/vendor/bootstrap.min.js"></script>
+	<script src="js/functions.js"></script>
+	<!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+	<script src="js/vendor/ie10-viewport-bug-workaround.js"></script>
+	
+	<script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Diseño de Imagen Corporativa",
+          "provider": {
+            "@type": "LocalBusiness",
+            "name": "Innk Graphics",
+            "url": "https://innk.mx",
+            "areaServed": {
+              "@type": "Place",
+              "name": "Guadalajara"
+            }
+          },
+          "name": "Servicios de Imagen Corporativa",
+          "description": "Innk Graphics se especializa en el desarrollo de imagen corporativa, creando logotipos y manuales de identidad visual para que las marcas destaquen en el mercado. Nuestro equipo creativo te ayuda a reflejar la esencia de tu negocio."
+        }
+    </script>
+</body>
+
+</html>
